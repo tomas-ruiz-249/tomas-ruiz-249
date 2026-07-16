@@ -9,6 +9,7 @@ I'm currently a 3rd year student at _Universidad del Rosario_, and I'm minoring 
 ![Go](https://img.shields.io/badge/Go-%2300ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-%23EFC23C?style=for-the-badge&logo=python&logoColor=%233776AB)
 ![React](https://img.shields.io/badge/React-%2326252A?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Typescript](https://img.shields.io/badge/TYPESCRIPT-%233178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ## Frameworks
 

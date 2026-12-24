@@ -11,12 +11,7 @@ I'm currently a 3rd year student at _Universidad del Rosario_, and I'm minoring 
 ![React](https://img.shields.io/badge/React-%2326252A?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Typescript](https://img.shields.io/badge/TYPESCRIPT-%233178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-## Frameworks
-
-![Next.js](https://img.shields.io/badge/Next.Js-%23000000?style=for-the-badge&logo=nextdotjs)
-
 ## Other Tools
-
 ![Git](https://img.shields.io/badge/Git-%23F03C2E?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux&logoColor=%23FCC624)
 ![PostgreSQL](https://img.shields.io/badge/Postgresql-%2333668E?style=for-the-badge&logo=postgresql&logoColor=white)
